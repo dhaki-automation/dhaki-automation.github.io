@@ -1,0 +1,28 @@
+# Dhaki Technologies
+
+> Dhaki designs bespoke smart and secure private environments for homes and offices in Dubai and the UAE: intelligent automation that is secure by design, local-first, and tailored to how each client lives and works.
+
+"Dhaki" (ذكي) is Arabic for smart or intelligent. Every Dhaki environment combines intelligent automation (adaptive lighting, climate and security, presence-aware logic, modular vendor-neutral architecture) with security built into every install (local-first control on site rather than in a vendor's cloud, hardened configuration of every device and account, encrypted 3-2-1 backups with tested restores, controlled and logged support access).
+
+## Environments
+
+- [Private Living](https://dhaki.ai/private-living/): Smart home environments. Presence-aware lighting, room-based climate, security and awareness, energy optimization, optional Apple, Google and Alexa control, privacy-first
+- [Private Workspaces](https://dhaki.ai/private-workspaces/): Intelligent office environments. Occupancy-driven lighting and climate, automatic meeting-room setup, energy optimization, local-first infrastructure
+
+## Company
+
+- [Home](https://dhaki.ai/): Philosophy, what Dhaki offers, the six-step process, client stories, contact
+- [Andres Bolivar](https://dhaki.ai/andres/): Co-Founder & Principal, contact card
+
+## Contact
+
+Dubai, United Arab Emirates. Consultations are booked over WhatsApp.
+
+- [Email](mailto:solutions@dhaki.ai): solutions@dhaki.ai
+- [WhatsApp](https://wa.me/971525673553): +971 52 567 3553
+
+## Optional
+
+- [Full text of this site](https://dhaki.ai/llms-full.txt): every public page in one Markdown file
+- [Instagram](https://instagram.com/dhaki.ai)
+- [LinkedIn](https://linkedin.com/company/dhakiai)
