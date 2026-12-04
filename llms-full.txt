@@ -1,0 +1,200 @@
+# Dhaki Technologies
+
+> Dhaki designs bespoke smart and secure private environments for homes and offices in Dubai and the UAE: intelligent automation that is secure by design, local-first, and tailored to how each client lives and works.
+
+Source: https://dhaki.ai. This file holds the text of every public page on the site. A shorter index is at https://dhaki.ai/llms.txt.
+
+Contact: Dubai, United Arab Emirates. Email solutions@dhaki.ai. WhatsApp or phone +971 52 567 3553 (https://wa.me/971525673553). Instagram https://instagram.com/dhaki.ai. LinkedIn https://linkedin.com/company/dhakiai.
+
+---
+
+# Home (https://dhaki.ai/)
+
+## Smart and Secure Private Environments
+
+Designed around how you live. Dhaki designs bespoke smart environments that are secure by design: spaces that are intuitive, discreet, and built to protect what matters most.
+
+Technology refined. Privacy embedded. Control preserved.
+
+## Our Philosophy
+
+Intelligent by Nature. Secure by Design. One seamless experience.
+
+We believe a modern private environment requires two fundamental strengths: intelligence and security, built into the same system.
+
+Automation shapes spaces that adapt naturally to how life unfolds. Security operates quietly beneath the surface, preserving privacy, resilience, and control across every system and device we install.
+
+A Dhaki environment doesn't just respond. It anticipates. It protects. True luxury is the freedom to live effortlessly, with confidence that everything essential is quietly taken care of.
+
+### "Dhaki" (ذكي)
+
+Arabic for Smart or Intelligent. We chose this name to honor the region we serve and to reflect our philosophy: the intelligence to adapt, paired with the wisdom to protect.
+
+## What We Offer
+
+Intelligent Spaces, Secure by Design. One service, built on a single commitment: your environment should think for you and protect you.
+
+### Intelligent Automation: Environments That Adapt to Life
+
+Modular, privacy-first smart environments for homes, offices, and hospitality spaces. Technology that disappears into architecture, leaving only effortless comfort.
+
+- Adaptive lighting, climate & security
+- Seamless ecosystem integration
+- Behavior-based automation logic
+- AI-driven environment intelligence
+- Modular, vendor-neutral architecture
+
+For residences and spaces that demand intelligence.
+
+### Secure by Design: Protection Built Into Every Install
+
+Security is not an add-on. Every Dhaki environment is configured to stay private, resilient, and under your control.
+
+- Local-first control that runs on site, not in a vendor's cloud
+- Hardened configuration of every device and account
+- Encrypted 3-2-1 backups with tested restores
+- Controlled, logged access for support
+
+Included in every Dhaki environment.
+
+## Our Environments
+
+Two distinct environments. Each project is designed from the ground up, tailored to your space, your lifestyle, and your level of required privacy.
+
+- Private Living: https://dhaki.ai/private-living/
+- Private Workspaces: https://dhaki.ai/private-workspaces/
+
+## A Clear, Considered Process
+
+Designed to create intelligent, secure private environments with precision and respect for your space.
+
+1. **Discovery Consultation**: We understand your lifestyle, priorities, and existing environment.
+2. **Smart Design & Risk Assessment**: We design a tailored environment, balancing intelligence, security, and long-term reliability.
+3. **Professional Installation**: Systems are installed with precision, care, and respect for your space.
+4. **Configuration & Hardening**: We configure, secure, and fine-tune every detail for real-world use.
+5. **Handover & Training**: A personal walkthrough ensures clarity, confidence, and control.
+6. **Aftercare Support**: Ongoing support to maintain performance, security, and peace of mind.
+
+## About Dhaki
+
+Global Expertise. Personal Commitment. Dhaki is built on deep technical expertise and direct, hands-on involvement. Every project is led with care, discretion, and a long-term view, combining global engineering standards with a highly personal level of involvement.
+
+## Client Stories
+
+- "Dhaki transformed our villa into something out of a movie. The team was incredibly warm and professional." (Customer in Jumeirah Golf Estates)
+- "During our villa renovation, Dhaki designed a complete smart solution for lights, sound, security, entertainment and climate. The result is amazing." (Customer in Springs Villas)
+- "I didn't know I needed smart automation until I tried Dhaki. Now I can't imagine my home without it. Everything feels effortless." (Customer in JVC)
+
+---
+
+# Private Living: Smart Home Environments (https://dhaki.ai/private-living/)
+
+## A Home That Thinks For You
+
+Technology disappears. Experience remains.
+
+## The Problem: Most Homes Require Constant Interaction
+
+Lights, temperature, and devices need to be adjusted manually. Even "smart homes" today are not truly smart.
+
+- Too many apps and controls
+- Automation that feels rigid or unreliable
+- Devices that don't work together
+- Lack of privacy and control over data
+
+## The Dhaki Approach: We Don't Install Gadgets. We Design Environments.
+
+Intelligent environments built around how you live.
+
+| Typical Smart Home | Dhaki Smart Home |
+|---|---|
+| App-controlled | Fully automated |
+| Motion-based | Presence-aware |
+| Generic setup | Tailored to you |
+| Cloud-dependent | Privacy-first |
+
+## Effortless Living
+
+You walk in. Lights adjust. Temperature is already comfortable. Your environment feels right, without doing anything. No switches. No apps. No friction.
+
+## What We Build Into Your Home
+
+- **Intelligent Lighting**: Presence-aware, no unnecessary on/off. Adaptive brightness and color temperature. Scene-based environments: relax, focus, night.
+- **Climate Control**: Automatic temperature adjustment. Room-based zone control. Comfort without waste.
+- **Presence Intelligence**: Detects real presence, not just movement. Enables natural, seamless automation.
+- **Security & Awareness**: Smart monitoring of activity. Alerts for unusual behavior.
+- **Energy Optimization**: Reduce unnecessary consumption. Smart control of idle systems.
+- **Seamless Control (Optional)**: Apple, Google, Alexa support. Wall controls and mobile access when needed.
+
+## Privacy & Control: Your Home Should Be Yours
+
+- Local-first systems
+- Minimal reliance on cloud services
+- Full control over your data
+
+## Designed Around Your Lifestyle
+
+Every home is different. This is not a template. It is a tailored experience.
+
+1. **Understand**: We learn how you live: your routines, preferences, and environment.
+2. **Design**: We create an intelligent system tailored around your lifestyle.
+3. **Implement**: We install and configure everything with precision and care.
+4. **Refine**: We optimize based on real use, until your home feels truly effortless.
+
+## Let's Design Your Home
+
+We analyze your space and design a system tailored to you. No commitment required.
+
+---
+
+# Private Workspaces: Intelligent Office Environments (https://dhaki.ai/private-workspaces/)
+
+## Your Office Should Think For You
+
+No apps. No buttons. No interruptions.
+
+## The Problem: Most Offices Are Inefficient Without Realising It
+
+Daily friction compounds silently. Systems that don't communicate create waste, lost time, and broken focus.
+
+- Lights and AC run unnecessarily
+- Workspaces require constant manual adjustment
+- Meeting rooms waste time and break flow
+- Systems don't communicate with each other
+
+## The Dhaki Approach: From Reactive Spaces to Intelligent Environments
+
+Dhaki transforms offices from spaces that react to spaces that anticipate.
+
+## When Your Team Arrives, Everything Is Ready
+
+When a meeting starts, the room prepares itself. Lights, screens, and environment align automatically.
+
+## Capabilities Built Into Your Office
+
+- **Intelligent Lighting**: Presence-aware, on only when needed. Adaptive brightness for focus and comfort.
+- **Climate Automation**: Zone-based temperature control. Efficient, occupancy-driven adjustment.
+- **Meeting Room Automation**: Instant, automatic room setup. Lights, screens, environment aligned on entry.
+- **Presence Intelligence**: Real occupancy detection, not just motion. Enables natural, uninterrupted automation.
+- **Energy Optimization**: Reduced consumption without manual effort. Smart control of idle systems.
+- **Secure, Private Infrastructure**: Local-first, professional-grade architecture. Designed for daily, uninterrupted use.
+
+## Built for Your Team, Your Space, Your Work
+
+1. **Understand**: We learn how your team works: routines, space usage, and pain points.
+2. **Design**: We create an intelligent office system tailored to your environment.
+3. **Implement**: We install and configure everything with minimal disruption.
+4. **Refine**: We optimize based on real team usage until everything runs without friction.
+
+## Let's Design Your Office
+
+We analyze your space, identify inefficiencies, and design a system tailored to how your team works. No commitment required.
+
+---
+
+# Andres Bolivar, Co-Founder & Principal (https://dhaki.ai/andres/)
+
+Intelligent Environments, Secure by Design. Dhaki.ai, Dubai, UAE.
+
+- Email: andres@dhaki.ai
+- WhatsApp: https://wa.me/audrum
